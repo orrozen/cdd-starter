@@ -13,7 +13,8 @@ Turn a discussion the user pastes into a design-log change that follows the repo
 - Grep `projects/<project>/design-log/` for the topic. Decide:
   - **No related log** → new entry.
   - **Related log, implementation not started** → edit that log's design sections.
-  - **Related log, implementation started** → append `## Implementation Results`. Don't touch the sections above it.
+  - **Related log, implementation started, decision still holds** → append `## Implementation Results`. Don't touch the sections above it.
+  - **Related log, implementation started, decision changed** → write a new entry that overrides it and links to it. In the old log, change only the status to `Superseded by <new log>`.
 
 ## 2. Filter with the newcomer test
 
