@@ -1,6 +1,6 @@
 # <Decision title: what we're doing, in one line>
 
-Date: YYYY-MM-DD · Status: Draft | Approved | Implemented · Links: `<ticket>`, `<design>`, `<PR>`
+Date: YYYY-MM-DD · Status: Draft | Approved | Implemented | Superseded by <log> · Links: `<ticket>`, `<design>`, `<PR>`
 
 ## Background
 
@@ -34,8 +34,9 @@ Inputs and outputs, before and after, or a short snippet. Keep it small; put lon
 What we gave up, what we rejected, and why.
 
 <!--
-Once implementation starts, don't edit the sections above.
-Append below this line instead:
+Once implementation starts, this log is frozen in time: don't edit the sections above.
+Append below this line instead. If the decision changes, write a new log that
+overrides this one, and set Status above to "Superseded by <new log>".
 
 ## Implementation Results
 
